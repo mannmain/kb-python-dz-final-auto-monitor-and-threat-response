@@ -1,0 +1,8 @@
+{"timestamp": "2026-03-04T10:00:00", "dest_ip": "8.8.8.8", "event_type": "flow"}
+{"timestamp": "2026-03-04T10:01:00", "dest_ip": "185.130.5.133", "event_type": "dns", "dns": {"rrname": "malware.com"}}
+{"timestamp": "2026-03-04T10:02:00", "src_ip": "192.168.1.100", "dest_ip": "103.224.182.250", "event_type": "http"}
+{"timestamp": "2026-03-04T10:03:00", "dest_ip": "91.240.118.200", "event_type": "flow"}
+{"timestamp": "2026-03-04T10:04:00", "dest_ip": "8.8.8.8", "event_type": "dns"}
+{"timestamp": "2026-03-04T10:05:00", "src_ip": "10.0.0.5", "dest_ip": "5.188.206.200", "event_type": "tls"}
+{"timestamp": "2026-03-04T10:06:00", "src_ip": "185.130.5.133", "dest_ip": "10.0.0.5", "event_type": "http"}
+{"timestamp": "2026-03-04T10:07:00", "dest_ip": "103.224.182.250", "event_type": "flow"}
